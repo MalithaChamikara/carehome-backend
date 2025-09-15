@@ -25,6 +25,7 @@ async function bootstrap() {
       methods:'*',
       
     })
-  await app.listen(process.env.PORT ?? 4500);
+  await app.listen(process.env.PORT ?? 4500,hostname:'0.0.0.0');
 }
 bootstrap();
+  
